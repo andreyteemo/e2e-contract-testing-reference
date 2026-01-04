@@ -1,1 +1,1 @@
-# e2e-contract-testing-reference
+# E2E Contract Testing reference project.
